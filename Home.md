@@ -1,6 +1,6 @@
 Welcome to the AntiCheat wiki!
 Quick Links:
-[Downloads]()
-[Issues/Help/Support]()
-[Pull requests]()
-[Changelog]()
+<br>[Downloads]()
+<br>[Issues/Help/Support]()
+<br>[Pull requests]()
+<br>[Changelog]()
