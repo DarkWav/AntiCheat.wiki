@@ -1,6 +1,6 @@
 Welcome to the AntiCheat wiki!
 Quick Links:
-<br>[Download 1 (](https://www.imagicalmine.net/community/plugins/anticheat.52/download?version=903)
+<br>[Download 1 (Server)](https://www.imagicalmine.net/community/plugins/anticheat.52/download?version=903)
 <br>[Download 2 (Wiki)](https://github.com/DarkWav/AntiCheat/wiki/Downloads)
 <br>[Issues/Help/Support](https://github.com/DarkWav/AntiCheat/issues)
 <br>[Pull requests](https://github.com/DarkWav/AntiCheat/pulls)
