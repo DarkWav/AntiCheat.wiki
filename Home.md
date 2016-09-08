@@ -1,5 +1,6 @@
 Welcome to the AntiCheat wiki!
-Current Features:
--AntiForceGameMode
--AntiForceField
-More Informations At ImagicalMine Forums.
+Quick Links:
+[Downloads]()
+[Issues/Help/Support]()
+[Pull requests]()
+[Changelog]()
