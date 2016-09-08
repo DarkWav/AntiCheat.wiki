@@ -87,3 +87,72 @@ The Config Update!
     shutten down, the server automatically shuts down. This will block Dragop.js.
     Note: I´m cuurently working on fixing the NoClip bug, until now, NoClip
     positives will be logged in the Console. 
+
+The "NoFalsePositives" Update
+
+    +Tryed to fix that NoClip False Positives.
+    Again:
+
+    OVER 1000 DOWNLOADS WE WROTE HISTORY! 
+
+GamingPilot2 likes this.
+WHAT THE HECK WHY WAS VECTOR3 NOT IMPLEMENTED????!!!!!!
+
+    WHAT THE HECK WHY WAS VECTOR3 NOT IMPLEMENTED?????!!!!!
+    +Implemented Vector3 to fix console crashing. 
+
+I forgot an important thing in the config update...
+
+    SORRY, i forgot an iportant point at the config update.
+    +Another try to fix the MASSIVE EventListener Bug. 
+
+My stuped MASSIVE bug...
+
+    Finally hotfixed that stuped config bug 100%.
+    +Optimized NoClip Detection - Added SafeMode.
+    +Updated Config - Don´t forget to update yours as well!
+    Warn: the NoClip´s SafeMode will make your server VERY slow!
+    Note: finally got that stuped config bug fixed :D. 
+
+NoClip BETA 1 is here!
+
+    +Added NoClip Detection - This is BETA!
+    +Updated config - don´t forget to update yours as well!
+    Note: Just 25 more downloads to 1000 we´re soooo close, guyz. 
+
+This is a Hotfix.
+
+    +Hotfixed EventListener. 
+
+The Speed Update.
+
+    +Updated Plugin Speed.
+    +Cleaned up a lot of things, used in earlier versions of the plugin.
+    +Changed Config - The Plugin WON`T WORK if you don´t update the Config!
+    +Removed AntiForceGameMode.
+    +Made Plugin Fast & Ready for the ImagicalContest.
+    Note: I finally made this 100% bugfree. We are very close to 1000 downloads
+    so keep downloading, guys. You´re AWESOME! 
+
+Another BIG Update!
+
+    +Added an EventListener.
+    +Added faster KillAura Detection.
+    +Updated and Fixed Config.
+    Note:
+    850 DOWNLOADS I GO CRAZY! 
+
+A small update.
+
+    +Fixed a permission. 
+
+Another BIG Update!
+
+    +Added REAL KillAura Detection (I waited so long for this :D).
+    +Added REAL AntiForceOP tool.
+    +Fixed some Language bugs.
+    +Updated system again.
+    +Fixed something in the AntiForceOP tool.
+    +Added AntiForceOP.txt.
+    +Updated Config.
+    Note: I´m soooooooo happy :D:D:D:D:D. 
