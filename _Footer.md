@@ -1,1 +1,1 @@
-# [VAC wiki](https://github.com/DarkWav/VAC/wiki)
+# [Switch to VAC wiki](https://github.com/DarkWav/VAC/wiki)
