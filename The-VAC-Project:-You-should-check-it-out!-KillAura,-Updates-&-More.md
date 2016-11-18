@@ -1,1 +1,1 @@
-# The VAC Project: You should check it out! KillAura, Updates & More<br>Click "Switch to VAC wiki" to Check it out!
+# The VAC Project: You should check it out! KillAura & More<br>Click "Switch to VAC wiki" to Check it out!
