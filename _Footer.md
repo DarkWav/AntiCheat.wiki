@@ -1,1 +1,2 @@
 # [Switch to VAC wiki](https://github.com/DarkWav/VAC/wiki)
+## [Home](https://github.com/DarkWav/AntiCheat/wiki)<br>[Back to Code](https://github.com/DarkWav/AntiCheat)<br>[Latest Phar](https://imagi.ga/QMQpJ)
